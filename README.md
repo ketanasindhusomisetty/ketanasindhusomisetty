@@ -14,7 +14,7 @@
 
 <div align="center">
 
-[**LinkedIn**](https://www.linkedin.com/in/ketanasindhu-somisetty-080804376/)　 •　 [**CodeChef**](https://www.codechef.com/users/sindhu_1119)
+[**LinkedIn**](https://www.linkedin.com/in/ketanasindhu-somisetty-080804376/)　 
 
 </div>
 
