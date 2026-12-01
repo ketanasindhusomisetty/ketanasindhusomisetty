@@ -26,7 +26,7 @@
 
 *Every contribution is a small step forward. Consistency creates momentum.*
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ketanasindhusomisetty&theme=dark&hide_border=true&background=070b16&ring=247bff&fire=ff354f&currStreakLabel=62a0ff&sideLabels=aab7d3&currStreakNum=f4f7ff&sideNums=f4f7ff&dates=aab7d3&v=5)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ketanasindhusomisetty&theme=dark&hide_border=true&background=070b16&ring=247bff&fire=ff354f&currStreakLabel=62a0ff&sideLabels=aab7d3&currStreakNum=f4f7ff&sideNums=f4f7ff&dates=aab7d3&v=6)](https://git.io/streak-stats)
 
 </div>
 
